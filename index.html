@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="connect.js"></script>
+
+</head>
+
+<body class="min-h-screen bg-gray-100 flex items-center justify-center px-4">
+
+    <div class="w-full max-w-lg bg-white rounded-xl shadow-lg p-6 md:p-8">
+
+        
+
+        <!-- Header -->
+        <header class="text-2xl md:text-3xl font-bold text-center text-blue-600 mb-6">
+            Bulk Email Sender
+        </header>
+
+        <!-- Form Section -->
+        <section class="space-y-4">
+            <form id="emailForm" class="space-y-4">
+
+            <div>
+                <label class="block font-medium mb-1">Module No:</label>
+                <input 
+                    type="text"
+                    name="module_no"
+                    placeholder="e.g. 01"
+                    class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+                >
+            </div>
+
+            <div>
+                <label class="block font-medium mb-1">Class No:</label>
+                <input 
+                    type="text"
+                    name="class_no"
+                    placeholder="e.g. 02"
+                    class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+                >
+            </div>
+
+            <div>
+                <label class="block font-medium mb-1">Topic:</label>
+                <input 
+                    type="text"
+                    name="topic"
+                    placeholder="e.g. Introduction to Nested Loops"
+                    class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+                >
+            </div>
+
+            <div>
+                <label class="block font-medium mb-1">Trainer:</label>
+                <input 
+                    type="text"
+                    name="trainer"
+                    placeholder="e.g. Rakib Joy"
+                    class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+                >
+            </div>
+
+            <div>
+                <label class="block font-medium mb-1">Date:</label>
+                <input 
+                    type="text"
+                    name="date"
+                    placeholder="e.g. Sunday, November 02, 2025"
+                    class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+                >
+            </div>
+
+            <button 
+                type="submit"
+                class="w-full bg-blue-500 text-white font-semibold py-2 rounded hover:bg-blue-600 transition duration-200"
+            >
+                Send Email
+            </button>
+
+        </form>
+
+        </section>
+
+    </div>
+
+</body>
+</html>
+
